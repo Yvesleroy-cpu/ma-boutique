@@ -1,0 +1,90 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg: #F4EFE6;
+    --surface: #FEFAF4;
+    --border: #E1D6C6;
+    --rouge: #B83C2A;
+    --rouge-l: #D95F47;
+    --rouge-d: #8A2A1C;
+    --sable: #E8D8B8;
+    --brun: #3F2A1C;
+    --brun-l: #6B4A30;
+    --brun-alt: #5C3A1E;
+    --text: #2A1E10;
+    --muted: #9A8570;
+    --vert: #2A5C3A;
+    --vert-l: #3A7A50;
+    --gold: #C8A95F;
+  }
+
+  body {
+    background-color: var(--bg);
+    color: var(--text);
+    font-family: 'DM Sans', sans-serif;
+  }
+
+  /* Toile artisanale subtile tissée d'Abidjan */
+  body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    background-image: repeating-linear-gradient(0deg, transparent 0, transparent 11px, rgba(92,58,30,0.045) 11px, rgba(92,58,30,0.045) 12px),
+                      repeating-linear-gradient(90deg, transparent 0, transparent 11px, rgba(92,58,30,0.045) 11px, rgba(92,58,30,0.045) 12px);
+    pointer-events: none;
+    z-index: 0;
+  }
+}
+
+.font-serif-cormorant {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+}
+
+.font-condensed {
+  font-family: 'Barlow Condensed', sans-serif;
+}
+
+.font-sans-dm {
+  font-family: 'DM Sans', sans-serif;
+}
+
+/* Ruban Wax Multicolore traditionnel d'Afrique de l'Ouest */
+.wax-divider {
+  height: 5px;
+  background: repeating-linear-gradient(90deg,
+    #8A2A1C 0, #8A2A1C 20px,
+    #3F2A1C 20px, #3F2A1C 36px,
+    #E8D8B8 36px, #E8D8B8 50px,
+    #2A5C3A 50px, #2A5C3A 66px,
+    #8A2A1C 66px, #8A2A1C 86px
+  );
+}
+
+.wax-divider-thin {
+  height: 3px;
+  background: repeating-linear-gradient(90deg,
+    #8A2A1C 0, #8A2A1C 16px,
+    #3F2A1C 16px, #3F2A1C 28px,
+    #E8D8B8 28px, #E8D8B8 40px,
+    #2A5C3A 40px, #2A5C3A 54px,
+    #8A2A1C 54px, #8A2A1C 70px
+  );
+}
+
+/* Custom delicate scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #DDD4C2;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #B83C2A;
+}
+

@@ -1,0 +1,6 @@
+{
+  "name": "Ma Boutique",
+  "description": "Boutique en ligne haut de gamme de créations textiles artisanales, boubous, agbadas et accessoires d'Abidjan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
